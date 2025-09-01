@@ -1,2 +1,1 @@
-# Amazon_Flipkart_Clone2
-Second part of Amazon-Flipkart Clone
+See backend/ and frontend-next/ folders. Follow instructions in .env.example files to run.
